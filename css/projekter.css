@@ -1,0 +1,52 @@
+/* projekter */
+.grid-4 {
+  display: block;
+}
+.container-1,
+.container-2,
+.container-3,
+.container-4 {
+  background-color: var(--color-card-bg);
+  border: 1px solid;
+  border-radius: var(--border-radius);
+  border-color: var(--color-card-border);
+  margin: 40px;
+  padding: 20px;
+  height: 600px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.container-4 {
+  margin-bottom: 100px;
+}
+
+.web,
+.uxui,
+.javascript,
+.indhold {
+  color: var(--color-h3);
+  background-color: var(--h3-headline-bg);
+  border: 1px solid;
+  border-radius: var(--border-radius);
+  border-color: var(--color-card-border);
+  margin: 10, 5px, 20px, 5px;
+  padding: 20px;
+}
+
+.grid-4 h1 {
+  display: grid;
+  justify-items: 1fr 1fr;
+  margin-top: 100px;
+  margin-left: 40px;
+}
+
+.grid-4 img {
+  margin-top: 50px;
+}
+
+@media (min-width: 800px) {
+  .grid-4 {
+    display: flex;
+  }
+}

@@ -8,8 +8,8 @@
   <link rel="stylesheet" href="css/generel.css">
   <link rel="stylesheet" href="css/burger.css">
   <link rel="stylesheet" href="css/custom.css">
-  <link rel="stylesheet" href="https://www.instagram.com/hustlersigne/">
-  <link rel="stylesheet" href="https://www.facebook.com/signe.baekmand/">
+  <link rel="stylesheet" href="css/headerfooter.css">
+  <link rel="stylesheet" href="css/index.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,6 +25,7 @@
   <meta name="robots" content="noindex">
 </head>
 
+
 <body>
   <header>
     <div id="logo">
@@ -32,10 +33,10 @@
         <img src="" alt="logo">
       </a>
     </div>
-
     <nav>
       <ul class="menu">
-        <button id="toggle-btn" class="toggle"></button>
+        <li><button id="toggle-btn" class="toggle"></button>
+        </li>
         <li><a href="projekter.html">PROJEKTER</a></li>
         <li><a href="mig.html">MIG</a></li>
       </ul>
@@ -71,8 +72,7 @@
   </main>
 
   <footer>
-
-    <div class="footer-section">
+    <div class=" footer-div">
       <div class="footer-kontakt">
         <img src="svg/phone.svg" alt="phone">
         <p>Signe Bækmand</p>
@@ -88,21 +88,26 @@
 
       <div class="footer-genvej">
         <h3>GENVEJ</h3>
-        <li><a href="projekter.html">PROJEKTER</a></li>
-        <li><a href="mig.html">MIG</a></li>
+        <ul>
+          <li><a href="projekter.html">PROJEKTER</a></li>
+          <li><a href="mig.html">MIG</a></li>
+        </ul>
       </div>
 
       <div class="footer-socials">
-        <img src="svg/fb.svg" alt="fb">
-        <li><a href="https://www.facebook.com/signe.baekmand/"></a></li>
 
-        <img src="svg/ig.svg" alt="ig">
-        <li><a href="https://www.instagram.com/hustlersigne/"></a></li>
+        <a href="https://www.facebook.com/signe.baekmand/">
+          <img src="svg/fb.svg" alt="fb">
+        </a>
+        <a href="https://www.instagram.com/hustlersigne/">
+          <img src="svg/ig.svg" alt="ig">
+        </a>
 
       </div>
     </div>
 
   </footer>
+
 
   <script src="java/burger.js"></script>
 </body>

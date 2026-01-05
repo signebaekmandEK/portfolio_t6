@@ -1,12 +1,18 @@
 const openWebBtn = document.querySelector("#openDialog1");
 const openUxuiBtn = document.querySelector("#openDialog2");
+const openJavaBtn = document.querySelector("#openDialog3");
+const openIndholdBtn = document.querySelector("#openDialog4");
 
 const closeWebBtn = document.querySelector("#closeDialog1");
 const closeUxuiBtn = document.querySelector("#closeDialog2");
+const closeJavaBtn = document.querySelector("#closeDialog3");
+const closeIndholdBtn = document.querySelector("#closeDialog4");
 
 /* Åbn */
 openWebBtn.addEventListener("click", openWebModal);
 openUxuiBtn.addEventListener("click", openUxuiModal);
+openJavaBtn.addEventListener("click", openJavaModal);
+openIndholdBtn.addEventListener("click", openIndholdModal);
 
 /* Luk */
 closeWebBtn.addEventListener("click", closeWebModal);

@@ -1,0 +1,51 @@
+.sb-text,
+.sb-laering {
+  background-color: var(--color-card-bg);
+  border: 1px solid;
+  border-radius: var(--border-radius);
+  border-color: var(--color-card-border);
+  margin: 40px;
+  padding: 20px;
+}
+
+.sb-img,
+.sb-skills {
+  color: var(--color-h3);
+  background-color: var(--h3-headline-bg);
+  border: 1px solid;
+  border-radius: var(--border-radius);
+  border-color: var(--color-card-border);
+  margin: 40px;
+  padding: 20px;
+}
+.sb-text-p {
+  background-color: var(--color-card-text-bg);
+  border-radius: 30px;
+  padding: 20px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.flex-1 h3,
+.flex-2 h3 {
+  border-radius: 30px;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+.flex-2 {
+  margin-bottom: 100px;
+}
+
+@media (min-width: 800px) {
+  .flex-1 {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+    align-items: stretch;
+  }
+  .flex-2 {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 10px;
+    margin-top: 3rem;
+  }
+}
