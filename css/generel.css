@@ -14,11 +14,18 @@ img {
 }
 
 h1 {
+  font-family: "DM Sans", sans-serif;
   color: var(--color-h1-1);
   font-size: var(--font-h1-size);
+  font-weight: 700;
+  font-style: bold;
+  font-optical-sizing: auto;
 }
 
 h2 {
+  font-family: "work Sans", sans-serif;
+  font-style: bold;
+  font-weight: var(--font-weight-h2);
   font-size: var(--font-h2-size);
   color: var(--color-h2);
   background-color: var(--h2-headline-bg);
@@ -28,31 +35,46 @@ h2 {
 }
 
 h3 {
+  font-family: "work Sans", sans-serif;
+  font-style: normal;
+  font-weight: var(--font-weight-h3);
   font-size: var(--font-h3-size);
   color: var(--color-h3);
   background-color: var(--h3-headline-bg);
   text-align: center;
 }
 p {
-  color: var(--color-text);
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
   font-size: 15px;
 }
-/* header knapper */
-/* CTA knapper */
+a {
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
+  font-size: 15px;
+}
+
+li a {
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
+  font-size: 12px;
+}
+
+/* header og footer knapper */
 .menu a,
 .nav .menu a {
-  color: var(--menu-color-text);
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
   border: 2px solid;
   border-radius: var(--border-radius);
   border-color: var(--menu-color-border);
   padding: 20px;
   text-decoration: none;
 }
-.footer-genvej li a {
-  padding: 5px;
-  margin-top: 20px;
-}
-
 .menu a:hover,
 .nav .menu a:hover,
 .footer-genvej li a:hover {
@@ -66,6 +88,12 @@ p {
   transform: scale(1.1);
   box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
 }
+
+.footer-genvej li a {
+  padding: 5px;
+  margin-top: 20px;
+}
+
 .footer-genvej li a:hover {
   padding: 8px;
   margin-top: 25px;
@@ -76,6 +104,13 @@ p {
   border-color: var(--menu-color-border);
   border-radius: var(--border-radius);
 }
+.footer p {
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
+  font-size: 12px;
+}
+/* CTA knapper */
 
 /* forside */
 .grid-1 {
