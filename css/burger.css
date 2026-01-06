@@ -12,7 +12,9 @@ header {
   align-items: center;
   padding: 40px;
   box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
 }
+
 #toggle-btn {
   display: none;
 }
@@ -80,7 +82,7 @@ nav.active .menu li a {
   }
   .menu {
     display: flex;
-    justify-items: space-between;
+    justify-content: space-between;
     gap: 40px;
     position: relative;
     text-decoration: none;

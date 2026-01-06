@@ -8,7 +8,7 @@
 
 .grid-4 img {
   width: 100%;
-  height: auto;
+  height: 200px;
 }
 
 .container-1,
@@ -25,9 +25,34 @@
   gap: 20px;
   margin-top: 40px;
   box-sizing: border-box;
+}
 
-  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
-  cursor: pointer;
+.container-1,
+.container-2,
+.container-3,
+.container-4 {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.container-1,
+.container-2,
+.container-3,
+.container-4 {
+  opacity: 0;
+  animation: fadeIn 1s forwards; /* animation starter automatisk ved load */
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
 }
 .container-1,
 .container-2,
@@ -52,14 +77,21 @@
   color: var(--color-h3);
   background-color: var(--h3-headline-bg);
   border-radius: var(--border-radius);
-  margin: 10 5px 20px 5px;
+  margin: 10px 5px 20px 5px;
   padding: 20px;
 }
 
 .grid-4 h1 {
   align-self: flex-end;
-  justify-items: 1fr 1fr;
+  justify-items: center;
   margin: 0;
+}
+.grid-4 h3 {
+  font-family: "Source sans", sans-serif;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  font-weight: 500;
+  letter-spacing: 1px;
 }
 
 .grid-4 img {
@@ -77,6 +109,7 @@
   .grid-4 img {
     width: 100%;
     height: auto;
+    padding: 40px;
   }
   .container-1,
   .container-2,

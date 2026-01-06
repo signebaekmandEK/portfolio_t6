@@ -21,6 +21,7 @@ dialog {
   justify-content: space-between;
   align-items: center;
   padding: 10px 20px;
+  border-bottom: 2px solid #402b26;
 }
 .flex-dialogheader {
   display: flex;
@@ -116,9 +117,13 @@ dialog h3 {
 .tekst-dialog {
   background-color: var(--color-card-text-bg);
   border-radius: 30px;
-  padding: 20px;
+  padding: 40px;
   margin-top: 20px;
   margin-bottom: 20px;
+}
+.tekst-dialog .cta-site {
+  margin: 40px;
+  padding: 10px;
 }
 
 @media (min-width: 840px) {
@@ -127,5 +132,9 @@ dialog h3 {
     border-radius: 30px;
     border: 2px solid var(--color-card-border);
     margin: 40px;
+  }
+  .tekst-dialog p {
+    border-radius: 30px;
+    margin: 20px 40px;
   }
 }
