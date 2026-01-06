@@ -23,13 +23,18 @@
   --color-btn-border: #5a1f2e;
   --color-btn-text: #5a1f2e;
 
+  /* CTA buttons */
+  --color-btn-text-vis: #f2ede9;
+  --color-btn-border-vis: #5a1f2e;
+  --color-btn-bg-vis: #5a1f2e;
+
   /* Active CTA buttons */
   --color-btn-hover-bg: #5a1f2e;
   --color-btn-hover-border: #f2ede9;
   --color-btn-hover-text: #f2ede9;
 
   /* H'ere og baggrunde dertil*/
-  --font-h1-size: 60px;
+  --font-h1-size: 70px;
   --color-h1-1: #401722;
   --color-h1-2: #5a1f2e;
   --h1-headline-bg: #bfc7d9;
@@ -42,15 +47,23 @@
   --color-h3: #f2ede9;
   --h3-headline-bg: #5a1f2e;
 
-  /* Fonts */
-  --font-family-sans: ui-sans-serif;
-
-  /* --font-weight-light: 300;
-  --font-weight-regular: 400;
-  --font-weight-medium: 500;
-  --font-weight-bold: 700; */
   /* p text */
-  --color-text: #000;
+  --font-family-p: "Source Sans 3", sans-serif;
+  --p-text-color: #000;
+  --p-font-style: normal;
+  --p-font-weight: 500px;
+
+  /* Fonts og styling */
+
+  --font-family-h1: "DM Sans", sans-serif;
+
+  --font-famly-h2: "work sans", sans-serif;
+  --font-style-h2: bold;
+  --font-weight-h2: 600;
+
+  --font-family-h3: "work sans", sans-serif;
+  --font-style-h3: normal;
+  --font-weight-h3: 400;
 
   /* Borders */
   --border-radius: 30px;

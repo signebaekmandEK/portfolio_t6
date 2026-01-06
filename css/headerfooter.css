@@ -1,0 +1,150 @@
+/* header og footer knapper */
+.menu a,
+.nav .menu a {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
+  border: 3px solid;
+  border-radius: var(--border-radius);
+  border-color: var(--menu-color-border);
+  padding: 20px;
+  text-decoration: none;
+  font-weight: var(--p-font-weight);
+  font-size: 15px;
+  font-weight: 500;
+}
+.menu a:hover,
+.nav .menu a:hover {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
+  color: var(--hoover-color-text);
+  background-color: var(--hoover-color-menu-bg);
+  border: 3px solid;
+  border-color: var(--menu-color-border);
+  border-radius: var(--border-radius);
+  padding: 20px;
+  transition: 0.1s ease-in;
+  transform: scale(1.1);
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#logo img {
+  height: 80px;
+  width: 80px;
+}
+
+.footer-genvej li a {
+  display: block;
+  text-align: center;
+  border: 2px solid var(--menu-color-border);
+  border-radius: var(--border-radius);
+  padding: 5px;
+  color: var(--color-text);
+  transition: 0.2s ease-in-out;
+}
+
+.footer-genvej li a:hover {
+  background-color: var(--hoover-color-menu-bg);
+  color: var(--hoover-color-text);
+  display: inline-block;
+  transform: scale(1.05);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+.footer-socials img:hover {
+  border: 3px solid;
+  border-color: var(--menu-color-border);
+  border-radius: var(--border-radius);
+}
+
+/* footer */
+footer {
+  background-color: var(--color-bg);
+  padding: 10px;
+  box-shadow: 0px -10px 10px rgba(0, 0, 0, 0.1);
+}
+.footer p {
+  font-family: var(--font-family-p);
+  font-style: var(--p-font-style);
+  color: var(--p-text-color);
+  font-size: 12px;
+}
+
+.footer-div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.footer-div img {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 30px;
+  width: 30px;
+  margin-left: 40px;
+  margin-right: 20px;
+}
+
+.footer-div p {
+  color: var(--color-text);
+  font-size: 14px;
+  padding: 5px;
+  font-weight: 400;
+}
+.footer-div li {
+  list-style: none;
+  align-items: center;
+  align-self: center;
+  padding: 10px;
+}
+.footer-div li a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.footer-kontakt,
+.footer-adresse {
+  text-align: center;
+  padding-left: 20px;
+}
+.footer-genvej {
+  font-size: 12px;
+  padding-left: 20px;
+  text-align: center;
+}
+.footer-genvej h3 {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+.footer-socials {
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+.footer-socials img {
+  margin-bottom: 40px;
+  height: 40px;
+  width: 40px;
+}
+
+@media (min-width: 840px) {
+  .nav .menu a {
+    display: none;
+  }
+  .footer-kontakt {
+    padding-left: 20px;
+  }
+  .footer-socials {
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 20px;
+  }
+}

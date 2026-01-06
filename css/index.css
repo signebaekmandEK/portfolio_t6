@@ -1,0 +1,42 @@
+/* forside */
+.grid-1,
+.grid-2 {
+  border-radius: 30px;
+  padding: 80px 20px;
+  margin: 40px;
+}
+
+.grid-1 {
+  background-color: var(--h1-headline-bg);
+}
+
+.grid-2 {
+  background-color: var(--color-card-text-bg);
+  border: 5px solid #bfc7d9;
+}
+
+.h1-1 h1 {
+  text-align: center;
+  color: var(--color-h1-1);
+  font-size: var(--font-h1-size);
+}
+
+.h1-2 h1 {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--color-h1-2);
+}
+
+@media (min-width: 840px) {
+  .h1-1 h1 {
+    text-align: center;
+    color: var(--color-h1-1);
+    font-size: var(--font-h1-size);
+  }
+  .h1-2 h1 {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--color-h1-2);
+    font-size: var(--font-h1-size);
+  }
+}

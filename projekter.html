@@ -9,22 +9,36 @@
     <link rel="stylesheet" href="css/burger.css">
     <link rel="stylesheet" href="css/custom.css">
     <link rel="stylesheet" href="css/dialog.css">
+    <link rel="stylesheet" href="css/headerfooter.css">
+    <link rel="stylesheet" href="css/projekter.css">
 
-    <link rel="stylesheet" href="https://www.instagram.com/hustlersigne/">
-    <link rel="stylesheet" href="https://www.facebook.com/signe.baekmand/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Bowlby+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=News+Cycle:wght@400;700&family=Sora:wght@100..800&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Bowlby+One&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=News+Cycle:wght@400;700&family=Sora:wght@100..800&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
     <meta name="robots" content="noindex">
 </head>
+
 
 <body>
     <header>
         <div id="logo">
             <a href="index.html">
-                <img src="" alt="logo">
+                <img src="logosb.svg" alt="logosb">
             </a>
         </div>
         <nav>
             <ul class="menu">
-                <button id="toggle-btn" class="toggle"></button>
+                <li><button id="toggle-btn" class="toggle"></button>
+                </li>
                 <li><a href="projekter.html">PROJEKTER</a></li>
                 <li><a href="mig.html">MIG</a></li>
             </ul>
@@ -48,54 +62,60 @@
                         Web
                     </h3>
                 </div>
-                <img src="fladudko.svg" alt="webimg">
+                <img src="t2.svg" alt="t2logo">
 
                 <h1>02.</h1>
             </div>
 
             <dialog id="webDialog">
-                <div class="xctn">
-                    <span onclick="this.parentElement.style.display = 'none';" class="closebtn">&times;</span>
+                <div class="dialog-header">
+                    <h2> 02.
+                        Grundlæggende Web
+                    </h2>
+                    <button id="closeDialog1" class="closebtn">&times;</button>
                 </div>
-                <h2> 02.
-                    Grundlæggende Web
-                </h2>
 
                 <div class=" box">
-                    <h3>INTRODUKTION</h3>
+                    <h3>Introduktion</h3>
                     <div class="tekst-dialog">
                         <p>I Tema 02 udarbejdede jeg et mobilsite, som også skulle udvikles i desktopformat i. Lære
                             at
                             forstå kodningsstrukturen ud fra udleverede wireframes og layoutdiagrammer.
-                            Første konstruktion af egentlige website.</p>
+                            Første konstruktion af egentlige website.
+                        </p>
+                        <img src="webp_portfolio/t2_webp/comp1.webp" alt="comp1">
                     </div>
-                    <img src="" alt="">
                 </div>
 
                 <div class="box">
-                    <h3>PROCESS</h3>
+                    <h3>Process</h3>
                     <div class="tekst-dialog">
-                        <p> Jeg skulle udarbejde en websitestruktur ud fra udleverede wirefrfames til 5 html sider.
+                        <p> Jeg skulle udarbejde en websitestruktur ud fra udleverede wirefrafames til 5 html sider.
                             Derudover lave en ny css fil, som linkes til på alle sider. Benytte brugen mediaquery,
                             html
                             (div’og classes efter
                             layoutdiagrammet), brug af grids.
-                            Check at det virker i browseren.</p>
+                            Check at det virker i browseren.
+                        </p>
+                        <img src="webp_portfolio/t2_webp/comp3.webp" alt="comp2">
+                        <img src="webp_portfolio/t2_webp/comp2g.webp" alt="comp3">
                     </div>
-                    <img src="fladudko.svg" alt="">
+
                 </div>
 
                 <div class="box">
-                    <h3>RESULTAT</h3>
+                    <h3>Resultat</h3>
                     <div class="tekst-dialog">
-                        <p>Her er resultatetet af min første website, som omhandlede browsere og computere.</p>
+                        <p>Her er resultatetet af min første website, som omhandlede browsere og computere.
+
+                        </p>
+                        <img src="webp_portfolio/t2_webp/kodecomp1.webp" alt="compkode1">
+                        <img src="webp_portfolio/t2_webp/kodecomp2.webp" alt="compkode2">
                     </div>
-                    <img src="fladudko.svg" alt="">
                     <div class="cta-site">
-                        <a href="">VIS SITE</a>
+                        <a href="https://signebaekmandek.github.io/01_website/index.html">VIS SITE</a>
                     </div>
                 </div>
-                <button id="closeDialog1">Luk</button>
             </dialog>
 
             <div class="container-2" id="openDialog2">
@@ -105,75 +125,188 @@
                         UX-UI
                     </h3>
                 </div>
-                <img src="fladudko.svg" alt="uxui">
+                <img src="my.svg" alt="itlogo">
                 <h1>03.</h1>
             </div>
 
             <dialog id="uxuiDialog">
-                <h2>03.
-                    <br>
-                    Grundlæggende UX-UI
-                </h2>
+                <div class="dialog-header">
+                    <h2> 03.
+                        Grundlæggende UX-UI
+                    </h2>
+                    <button id="closeDialog2" class="closebtn">&times;</button>
+                </div>
 
                 <div class="box">
-                    <h3>INTRODUKTION</h3>
+                    <h3>Introduktion</h3>
                     <div class="tekst-dialog">
                         <p> I Tema 03 skulle vi i løbet af 4 uger designe og lave eget website om et valgfrit emne.
 
                             Min selvvalgte emnesite tilblev en rejseguide til Italien med afsæt i lokales anbefalinger.
+
                         </p>
+                        <img src="webp_portfolio/t3_webp/t3italy.webp" alt="it1">
                     </div>
                 </div>
                 <div class="box">
-                    <h3>PROCESS</h3>
+                    <h3>Process</h3>
                     <div class="tekst-dialog">
-                        <p> </p>
+                        <p> ..
+
+                        </p>
+                        <img src="webp_portfolio/t3_webp/t3grid.webp" alt="it2">
+                        <img src="webp_portfolio/t3_webp/t3kode.webp" alt="itkode1">
                     </div>
-                    <img src="" alt="">
+
                 </div>
 
                 <div class="box">
-                    <h3>RESULTAT</h3>
+                    <h3>Resultat</h3>
                     <div class="tekst-dialog">
-                        <p></p>
+                        <p>..
+
+                        </p>
+                        <img src="webp_portfolio/t3_webp/t3gestalt.webp" alt="it3">
                     </div>
-                    <img src="fladudko.svg" alt="">
+
 
                     <div class="cta-site">
-                        <a href="https://signebaekmandek.github.io/LaktoseEmergency/index.html">VIS SITE</a>
+                        <a href="https://signebaekmandek.github.io/Localitaly/index.html">VIS SITE</a>
                     </div>
                 </div>
-                <button id="closeDialog2">Luk</button>
             </dialog>
 
-            <div class="container-3">
+            <div class="container-3" id="openDialog3">
                 <div class="javascript">
                     <h3>Grundlæggende
                         <br>
                         Javascript
                     </h3>
                 </div>
-                <img src="fladudko.svg" alt="java">
+                <img src="fladudko.svg" alt="t4svg">
                 <h1>04.</h1>
             </div>
 
-            <div class="container-4">
+            <dialog id="javaDialog">
+                <div class="dialog-header">
+                    <h2>04.
+                        Grundlæggende Javascript
+                    </h2>
+                    <button id="closeDialog3" class="closebtn">&times;</button>
+                </div>
+
+
+                <div class="box">
+                    <h3>Introduktion</h3>
+                    <div class="tekst-dialog">
+                        <p> I Tema 04 havde vi til opgave, at skabe et Emergency-site. Her lærte vi at benytte
+                            Javascript og de funktioner skriftet indeholder.
+                            <br>
+                            Mit selvagte undertema var Laktose-intolerance.
+                        </p>
+                        <img src="webp_portfolio/t4_webp/t4forside.webp" alt="t41">
+                    </div>
+
+                </div>
+                <div class="box">
+                    <h3>Process</h3>
+                    <div class="tekst-dialog">
+                        <p>
+                            Research og idé
+                            Digital prototype
+                            Tests
+                            Kodet site
+                            Præsentation
+                            Dokumentation
+                        </p>
+                        <img src="webp_portfolio/t4_webp/t4dialog.webp" alt="t42">
+                        <img src="webp_portfolio/t4_webp/kodedialog.webp" alt="t4kode1">
+                    </div>
+
+                </div>
+
+                <div class="box">
+                    <h3>Resultat</h3>
+                    <div class="tekst-dialog">
+                        <p>..</p>
+                        <img src="webp_portfolio/t4_webp/t4hotspot.webp" alt="t43">
+                        <img src="webp_portfolio/t4_webp/t4dialog.webp" alt="t44">
+                    </div>
+
+                    <div class="cta-site">
+                        <a href="https://signebaekmandek.github.io/LaktoseEmergency/index.html">VIS SITE</a>
+                    </div>
+                </div>
+            </dialog>
+
+            <div class="container-4" id="openDialog4">
                 <div class="indhold">
                     <h3>Grundlæggende
                         <br>
                         Indhold
                     </h3>
                 </div>
-                <img src="fladudko.svg" alt="indhold">
+                <img src="logomc.svg" alt="mclogo">
                 <h1>05.</h1>
             </div>
+            <dialog id="indholdDialog">
+                <div class="dialog-header">
+                    <h2>05.
+                        Grundlæggende Indhold
+                    </h2>
+                    <button id="closeDialog4" class="closebtn">&times;</button>
+                </div>
+
+
+                <div class="box">
+                    <h3>Introduktion</h3>
+                    <div class="tekst-dialog">
+                        <p> I Tema 05 arbejde jeg i gruppe med et redesign af en selvvalgt virksomheds website. Her var
+                            samarbejdet med virksomheden og indholdsproduktionen i fokus.
+                        </p>
+                        <img src="webp_portfolio/t5_webp/indhold.webp" alt="t5indhold">
+                    </div>
+
+
+                </div>
+                <div class="box">
+                    <h3>Process</h3>
+                    <div class="tekst-dialog">
+                        <p>
+                            Research: Deskresearch og interview
+                            Idéudvikling: Moodboard, styletile, sitemap, mockup-wireframes
+                            Digital prototype: lo-fi til Hi-fi
+                            Tests: 5 sek, Tænke højt og lighthousetest
+                            Indhold: Tekst, foto og video
+                        </p>
+                        <img src="webp_portfolio/t5_webp/t5video.webp" alt="t5kode1">
+                        <img src="webp_portfolio/t5_webp/t5form.webp" alt="t5kode2">
+                    </div>
+
+                </div>
+
+                <div class="box">
+                    <h3>Resultat</h3>
+                    <div class="tekst-dialog">
+                        <p>Redesignet tog udgangspunkt i vores research, hvor resultatet afspejlede virksomehdens
+                            brand-identitet.
+                        </p>
+                        <img src="webp_portfolio/t5_webp/t5news.webp" alt="t5news">
+                    </div>
+
+
+                    <div class="cta-site">
+                        <a href="https://frederikhn97.github.io/McKormann/">VIS SITE</a>
+                    </div>
+                </div>
+            </dialog>
+
 
         </section>
     </main>
 
     <footer>
-
-        <div class="footer-section">
+        <div class=" footer-div">
             <div class="footer-kontakt">
                 <img src="svg/phone.svg" alt="phone">
                 <p>Signe Bækmand</p>
@@ -189,21 +322,26 @@
 
             <div class="footer-genvej">
                 <h3>GENVEJ</h3>
-                <li><a href="projekter.html">PROJEKTER</a></li>
-                <li><a href="mig.html">MIG</a></li>
+                <ul>
+                    <li><a href="projekter.html">PROJEKTER</a></li>
+                    <li><a href="mig.html">MIG</a></li>
+                </ul>
             </div>
 
             <div class="footer-socials">
-                <img src="svg/fb.svg" alt="fb">
-                <li><a href="https://www.facebook.com/signe.baekmand/"></a></li>
 
-                <img src="svg/ig.svg" alt="ig">
-                <li><a href="https://www.instagram.com/hustlersigne/"></a></li>
+                <a href="https://www.facebook.com/signe.baekmand/">
+                    <img src="svg/fb.svg" alt="fb">
+                </a>
+                <a href="https://www.instagram.com/hustlersigne/">
+                    <img src="svg/ig.svg" alt="ig">
+                </a>
 
             </div>
         </div>
 
     </footer>
+
 
     <script src="java/burger.js"></script>
     <script src="java/dialog.js"></script>
