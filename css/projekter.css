@@ -52,13 +52,13 @@
   color: var(--color-h3);
   background-color: var(--h3-headline-bg);
   border-radius: var(--border-radius);
-  margin: 10 5px 20px 5px;
+  margin: 10px 5px 20px 5px;
   padding: 20px;
 }
 
 .grid-4 h1 {
   align-self: flex-end;
-  justify-items: 1fr 1fr;
+  justify-items: center;
   margin: 0;
 }
 

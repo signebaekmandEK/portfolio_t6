@@ -80,7 +80,7 @@ nav.active .menu li a {
   }
   .menu {
     display: flex;
-    justify-items: space-between;
+    justify-content: space-between;
     gap: 40px;
     position: relative;
     text-decoration: none;

@@ -56,9 +56,3 @@ function openIndholdModal() {
 function closeIndholdModal() {
   document.querySelector("#indholdDialog").close();
 }
-
-/*
-document.querySelector(".container-1").onclick = () => {
-  window.location.href = "index.html";
-};
-*/
