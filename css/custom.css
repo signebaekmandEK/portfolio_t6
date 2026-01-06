@@ -23,6 +23,11 @@
   --color-btn-border: #5a1f2e;
   --color-btn-text: #5a1f2e;
 
+  /* CTA buttons */
+  --color-btn-text-vis: #f2ede9;
+  --color-btn-border-vis: #5a1f2e;
+  --color-btn-bg-vis: #5a1f2e;
+
   /* Active CTA buttons */
   --color-btn-hover-bg: #5a1f2e;
   --color-btn-hover-border: #f2ede9;
@@ -46,6 +51,7 @@
   --font-family-p: "Source Sans 3", sans-serif;
   --p-text-color: #000;
   --p-font-style: normal;
+  --p-font-weight: 500px;
 
   /* Fonts og styling */
 

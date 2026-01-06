@@ -1,36 +1,61 @@
 /* header og footer knapper */
 .menu a,
 .nav .menu a {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
   font-family: var(--font-family-p);
   font-style: var(--p-font-style);
   color: var(--p-text-color);
-  border: 2px solid;
+  border: 3px solid;
   border-radius: var(--border-radius);
   border-color: var(--menu-color-border);
   padding: 20px;
   text-decoration: none;
+  font-weight: var(--p-font-weight);
+  font-size: 15px;
+  font-weight: 500;
 }
 .menu a:hover,
-.nav .menu a:hover,
-.footer-genvej li a:hover {
+.nav .menu a:hover {
+  display: inline-block;
+  width: 150px;
+  text-align: center;
   color: var(--hoover-color-text);
   background-color: var(--hoover-color-menu-bg);
-  border: 2px solid;
+  border: 3px solid;
   border-color: var(--menu-color-border);
   border-radius: var(--border-radius);
-  padding: 25px;
+  padding: 20px;
   transition: 0.1s ease-in;
   transform: scale(1.1);
   box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
 }
 
+#logo img {
+  height: 80px;
+  width: 80px;
+}
+
+.footer-genvej li a {
+  display: block;
+  text-align: center;
+  border: 2px solid var(--menu-color-border);
+  border-radius: var(--border-radius);
+  padding: 5px;
+  color: var(--color-text);
+  transition: 0.2s ease-in-out;
+}
+
 .footer-genvej li a:hover {
-  padding: 8px;
-  margin-top: 25px;
-  margin-bottom: 8px;
+  background-color: var(--hoover-color-menu-bg);
+  color: var(--hoover-color-text);
+  display: inline-block;
+  transform: scale(1.05);
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
 }
 .footer-socials img:hover {
-  border: 2px solid;
+  border: 3px solid;
   border-color: var(--menu-color-border);
   border-radius: var(--border-radius);
 }
@@ -68,8 +93,9 @@ footer {
 
 .footer-div p {
   color: var(--color-text);
-  font-size: 12px;
+  font-size: 14px;
   padding: 5px;
+  font-weight: 400;
 }
 .footer-div li {
   list-style: none;
@@ -96,18 +122,20 @@ footer {
   font-size: 15px;
   padding: 10px;
   border-radius: 10px;
-}
-.footer-genvej li a {
-  padding: 5px;
-  margin-top: 20px;
+  margin-bottom: 5px;
 }
 
 .footer-socials {
   cursor: pointer;
   padding-bottom: 5px;
 }
+.footer-socials img {
+  margin-bottom: 40px;
+  height: 40px;
+  width: 40px;
+}
 
-@media (min-width: 800px) {
+@media (min-width: 840px) {
   .nav .menu a {
     display: none;
   }

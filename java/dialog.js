@@ -17,6 +17,8 @@ openIndholdBtn.addEventListener("click", openIndholdModal);
 /* Luk */
 closeWebBtn.addEventListener("click", closeWebModal);
 closeUxuiBtn.addEventListener("click", closeUxuiModal);
+closeJavaBtn.addEventListener("click", closeJavaModal);
+closeIndholdBtn.addEventListener("click", closeIndholdModal);
 
 /******** webDialog********/
 function openWebModal() {
@@ -35,8 +37,28 @@ function closeUxuiModal() {
   document.querySelector("#uxuiDialog").close();
 }
 
-/*****  
+/*** javaDialog ***/
+
+function openJavaModal() {
+  document.querySelector("#javaDialog").showModal();
+}
+
+function closeJavaModal() {
+  document.querySelector("#javaDialog").close();
+}
+
+/*** IndholdDialog ***/
+
+function openIndholdModal() {
+  document.querySelector("#indholdDialog").showModal();
+}
+
+function closeIndholdModal() {
+  document.querySelector("#indholdDialog").close();
+}
+
+/*
 document.querySelector(".container-1").onclick = () => {
   window.location.href = "index.html";
 };
-***/
+*/

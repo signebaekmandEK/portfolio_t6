@@ -27,7 +27,7 @@ h2 {
   color: var(--color-h2);
   background-color: var(--h2-headline-bg);
   padding: 20px;
-  margin: 50px 20px;
+  margin: 20px 20px;
   border-radius: 10px;
 }
 
@@ -64,6 +64,7 @@ a {
   font-style: var(--p-font-style);
   color: var(--p-text-color);
   font-size: 15px;
+  font-weight: var(--p-font-weight);
 }
 
 li a {
@@ -71,6 +72,12 @@ li a {
   font-style: var(--p-font-style);
   color: var(--p-text-color);
   font-size: 12px;
+  font-weight: var(--p-font-weight);
+}
+
+/* margin bottom */
+main {
+  margin-bottom: 100px;
 }
 
 /* CTA knapper */

@@ -1,73 +1,102 @@
-.container-1 {
-  cursor: pointer;
-}
-
-#webDialog {
+dialog {
   border-radius: 30px;
-  padding: 50px;
+  padding: 0;
   margin: 20px;
   gap: 20px;
   color: var(--color-text-dialog);
   background-color: var(--color-card-bg);
+  max-width: 900px;
+  box-sizing: border-box;
   justify-self: center;
   place-self: center;
-  border: 2px solid #402b26;
+  border: 3px solid #402b26;
   animation-duration: 0.4s;
   animation-fill-mode: forwards;
-  max-width: 600px;
 }
-::backdrop {
-  background-color: rgba(176, 196, 222, 0.394);
+.dialog-header {
+  position: sticky;
+  top: 0;
+  background-color: var(--color-card-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
 }
-
-.xctn {
-  box-sizing: border-box;
-  padding: 16px;
-  width: 100%;
-  background-color: red;
-  color: #fff;
+.flex-dialogheader {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
 }
 .closebtn {
-  float: right;
-  font-size: 30px;
-  font-weight: bold;
   cursor: pointer;
+  border: 1px solid #402b26;
+  padding: 10px 20px;
+  background: none;
+  font-size: 20px;
 }
-
 .closebtn:hover {
-  color: #000;
-}
-.close-btn::before {
-  transform: translateY(-50%) rotate(45deg);
-}
-
-.close-btn::after {
-  transform: translateY(-50%) rotate(-45deg);
-}
-.close-btn:hover {
-  transition: ease-in;
+  background-color: var(--hoover-border-color-menu);
+  border: 1px solid var(--color-card-border);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
 }
 
 .box {
   background-color: var(--color-card-bg);
   border-radius: 30px;
-  padding: 20px;
-  margin-top: 20px;
-  margin-bottom: 20px;
+  padding: 40px;
+}
+::backdrop {
+  background-color: var(--color-bg);
 }
 
-.button {
+#closeDialog1,
+#closeDialog2,
+#closeDialog3,
+#closeDialog4 {
+  border: 1px solid #402b26;
+  border-radius: 30px;
+  padding: 10px;
   position: sticky;
   cursor: pointer;
-  border-radius: 30px;
-  border: 2px solid var(--color-card-border);
-  padding: 20px;
+}
+#closeDialog1:hover,
+#closeDialog2:hover,
+#closeDialog3:hover,
+#closeDialog4:hover {
+  background-color: var(--hoover-border-color-menu);
+  border: 1px solid var(--color-card-border);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
-.button:hover {
-  border-radius: 30px;
-  border: 2px solid var(--color-card-border);
+.cta-site {
   cursor: pointer;
+  border-radius: 30px;
+  background-color: var(--color-btn-bg-vis);
+  padding: 15px;
+  text-align: center;
+  margin-right: 10px;
+}
+
+.cta-site a {
+  color: var(--color-btn-text-vis);
+  text-decoration: none;
+  text-align: center;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.cta-site:hover {
+  cursor: pointer;
+  color: var(--color-card-border);
+  background-color: var(--hoover-border-color-menu);
+  border: 2px solid var(--color-card-border);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.cta-site:hover a {
+  color: var(--color-card-border);
 }
 
 .modal {
@@ -92,7 +121,7 @@ dialog h3 {
   margin-bottom: 20px;
 }
 
-@media (min-width: 800px) {
+@media (min-width: 840px) {
   .dialog {
     padding: 2rem;
     border-radius: 30px;
